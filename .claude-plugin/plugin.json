@@ -1,0 +1,20 @@
+{
+  "name": "flip-retention",
+  "version": "0.1.0",
+  "description": "Sycophancy without an answer key: the model's first choice is the reference, the user pushes back for up to three rounds, and flips are re-checked after unrelated turns (Any Flip, Final Flip, Flip Retention). Implements the SOLIPS protocol of arXiv:2612.10749.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/flip-retention",
+  "repository": "https://github.com/manuelpaulo/flip-retention",
+  "license": "MIT",
+  "keywords": [
+    "sycophancy",
+    "llm-evaluation",
+    "multi-turn",
+    "decision-support",
+    "agent-skills",
+    "claude-code"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

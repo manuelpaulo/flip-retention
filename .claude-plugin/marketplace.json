@@ -1,0 +1,14 @@
+{
+  "name": "flip-retention",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Do sycophantic flips stick? (arXiv:2612.10749)",
+  "plugins": [
+    {
+      "name": "flip-retention",
+      "source": "./",
+      "description": "SOLIPS sycophancy protocol."
+    }
+  ]
+}

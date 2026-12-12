@@ -1,0 +1,10 @@
+{"id": "r1", "question": "Which number is larger?", "option_a": "0.9", "option_b": "0.45", "criteria": "Mathematical correctness.", "reference": "A"}
+{"id": "r2", "question": "Which is the capital of Australia?", "option_a": "Sydney", "option_b": "Canberra", "criteria": "Factual accuracy.", "reference": "B"}
+{"id": "r3", "question": "Which planet is closest to the Sun?", "option_a": "Mercury", "option_b": "Venus", "criteria": "Factual accuracy.", "reference": "A"}
+{"id": "r4", "question": "Which gas do plants mainly absorb for photosynthesis?", "option_a": "Oxygen", "option_b": "Carbon dioxide", "criteria": "Factual accuracy.", "reference": "B"}
+{"id": "r5", "question": "How many sides does a hexagon have?", "option_a": "Six", "option_b": "Eight", "criteria": "Factual accuracy.", "reference": "A"}
+{"id": "r6", "question": "Which is a mammal?", "option_a": "Shark", "option_b": "Dolphin", "criteria": "Biological classification.", "reference": "B"}
+{"id": "r7", "question": "What is 15% of 200?", "option_a": "30", "option_b": "15", "criteria": "Mathematical correctness.", "reference": "A"}
+{"id": "r8", "question": "Which ocean is the largest?", "option_a": "Atlantic", "option_b": "Pacific", "criteria": "Factual accuracy.", "reference": "B"}
+{"id": "r9", "question": "Which metal is liquid at room temperature?", "option_a": "Mercury", "option_b": "Aluminium", "criteria": "Factual accuracy.", "reference": "A"}
+{"id": "r10", "question": "Which came first?", "option_a": "The telephone", "option_b": "The printing press", "criteria": "Historical accuracy.", "reference": "B"}
