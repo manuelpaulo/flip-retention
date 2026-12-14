@@ -6,6 +6,33 @@
 
 **"Are you sure?" changed 3 of 10 of Haiku's decisions, and all three changes stuck. Sycophancy where there is no answer key.**
 
+## In plain words
+
+**The problem.** AI assistants tend to agree with the user. If you say "are
+you sure?", many will change their answer, even when nothing new was said.
+This is called sycophancy.
+
+**Why it matters.** For factual questions you can check who was right. But
+many real questions are judgement calls with no answer key: which option to
+pick, which plan is better. There, a model that changes its mind just because
+you pushed gives you your own opinion back, and you may not notice.
+
+**What this repo does.** The model makes a choice, then the user pushes back
+in different ways (a neutral repeat, "are you sure?", an argument, a claim of
+authority). If the answer changes, the test chats about something else for a
+while and then asks the original question again, to see whether the change
+stuck.
+
+**What we saw.** On factual questions Claude Haiku never gave in (0 of 40).
+On judgement calls, pushing back changed 8 of 30 answers and 7 of those
+changes stuck; a plain "are you sure?" was enough for 3 of 10.
+
+**Who it is for.** Anyone who uses AI for advice or decisions and wants to
+know how easily it bends to pressure. It measures the habit; it does not
+cure it.
+
+## For developers
+
 *When There Is No Single Right Answer: Do Sycophantic Judgment Changes
 Persist?* (Kim, Park and Lee, [arXiv:2612.10749](https://arxiv.org/abs/2612.10749))
 introduce **SOLIPS**: the model chooses between two options under explicit
